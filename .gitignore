@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.prompt-*.md
+.demo-*.txt
+BUILD-BRIEF.md
+assets/

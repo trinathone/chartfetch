@@ -1,0 +1,6 @@
+dependencies:
+- name: sub
+  repository: oci://registry.example.test/charts
+  version: 1.0.0
+digest: sha256:abc123
+generated: "2026-12-01T00:00:00Z"

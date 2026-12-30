@@ -1,0 +1,1 @@
+{"type":"object","properties":{"resources":{"$ref":"https://schemas.example.test/k8s/resourcerequirements.json"},"local":{"$ref":"file:///etc/passwd"},"ok":{"$ref":"#/definitions/port"}},"definitions":{"port":{"type":"integer"}}}
